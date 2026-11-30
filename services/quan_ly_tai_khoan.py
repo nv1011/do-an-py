@@ -2,16 +2,24 @@
 from datetime import date
 from models.tai_khoan import TaiKhoan
 from services.json_store import JsonStore
-from config import DANH_SACH_VAI_TRO, VAI_TRO_ADMIN, VAI_TRO_LE_TAN, FILE_TAI_KHOAN
+from config import DANH_SACH_VAI_TRO, VAI_TRO_ADMIN, VAI_TRO_LE_TAN, VAI_TRO_BAC_SI, FILE_TAI_KHOAN
+from utils.validators import la_ma_bac_si_hop_le
 
 
 class QuanLyTaiKhoan:
-    """Quản lý danh sách tài khoản, xác thực bảo mật và phân quyền hệ thống."""
+    """Quản lý danh sách tài khoản, xác thực bảo mật và phân quyền hệ thống.
 
-    def __init__(self, json_store=None, ten_file=FILE_TAI_KHOAN):
+    Hỗ trợ 3 vai trò:
+        - 'admin': Quản trị viên hệ thống.
+        - 'le_tan': Nhân viên lễ tân / tiếp đón.
+        - 'bac_si': Bác sĩ chuyên môn (gắn liền với mã bác sĩ 9 số).
+    """
+
+    def __init__(self, json_store=None, ten_file=FILE_TAI_KHOAN, quan_ly_bac_si=None):
         """Khởi tạo dịch vụ quản lý tài khoản với bộ lưu trữ JsonStore."""
         self.store = json_store or JsonStore()
         self.ten_file = ten_file
+        self.quan_ly_bac_si = quan_ly_bac_si
         self._danh_sach = []
         self.nap_du_lieu()
 
@@ -47,15 +55,30 @@ class QuanLyTaiKhoan:
                 return tk
         return None
 
+    def tim_theo_ma_bac_si(self, ma_bac_si):
+        """Tìm tài khoản được liên kết với mã bác sĩ cụ thể."""
+        if not ma_bac_si:
+            return None
+        ma_clean = str(ma_bac_si).strip()
+        for tk in self._danh_sach:
+            if tk.vai_tro == VAI_TRO_BAC_SI and tk.ma_bac_si == ma_clean:
+                return tk
+        return None
+
+    def lay_theo_vai_tro(self, vai_tro):
+        """Lọc danh sách các tài khoản theo vai trò cụ thể ('admin', 'le_tan', 'bac_si')."""
+        vt_clean = str(vai_tro).strip().lower()
+        return [tk for tk in self._danh_sach if tk.vai_tro == vt_clean]
+
     def _la_admin(self, nguoi_thuc_hien):
-        """True nếu nguoi_thuc_hien (tên đăng nhập) là tài khoản admin đang hoạt động."""
+        """Kiểm tra người thực hiện thao tác có phải là tài khoản admin đang hoạt động hay không."""
         if not nguoi_thuc_hien:
             return False
         tk = self.tim_theo_ten(nguoi_thuc_hien)
         return tk is not None and tk.trang_thai and tk.vai_tro == VAI_TRO_ADMIN
 
     def xac_thuc(self, ten_dang_nhap, mat_khau_nhap):
-        """Xác thực đăng nhập. Trả về tên vai trò ('admin' hoặc 'le_tan') nếu đúng; None nếu sai."""
+        """Xác thực đăng nhập người dùng bằng thuật toán băm mật khẩu kèm salt."""
         tk = self.tim_theo_ten(ten_dang_nhap)
         if not tk or not tk.trang_thai:
             return None
@@ -83,8 +106,12 @@ class QuanLyTaiKhoan:
         except ValueError as e:
             return False, str(e)
 
-    def tao_tai_khoan(self, ten, mat_khau, vai_tro, nguoi_thuc_hien=None):
-        """Tạo tài khoản mới trong hệ thống (Quyền hạn: Chỉ Admin)."""
+    def tao_tai_khoan(self, ten, mat_khau, vai_tro, nguoi_thuc_hien=None, ma_bac_si=None):
+        """Tạo tài khoản mới trong hệ thống (Quyền hạn: Chỉ Admin).
+
+        Khi vai trò là 'bac_si', bắt buộc phải cung cấp mã bác sĩ hợp lệ (9 chữ số)
+        và chưa có tài khoản nào khác được gán cho bác sĩ đó.
+        """
         if not self._la_admin(nguoi_thuc_hien):
             return False, "Quyền bị từ chối: Chỉ quản trị viên mới có quyền tạo tài khoản!", None
 
@@ -92,8 +119,40 @@ class QuanLyTaiKhoan:
         if self.tim_theo_ten(ten_clean):
             return False, f"Tên đăng nhập '{ten_clean}' đã tồn tại trong hệ thống!", None
 
+        vai_tro_clean = (vai_tro or "").strip().lower()
+        if vai_tro_clean not in DANH_SACH_VAI_TRO:
+            hop_le = ", ".join(DANH_SACH_VAI_TRO)
+            return False, f"Vai trò không hợp lệ! Chỉ chấp nhận: {hop_le}", None
+
+        ma_bs_clean = str(ma_bac_si).strip() if ma_bac_si is not None else None
+
+        # Ràng buộc đối với tài khoản vai trò Bác sĩ
+        if vai_tro_clean == VAI_TRO_BAC_SI:
+            # Nếu chưa truyền ma_bac_si, kiểm tra xem tên đăng nhập có phải là mã bác sĩ 9 số không
+            if not ma_bs_clean:
+                if la_ma_bac_si_hop_le(ten_clean):
+                    ma_bs_clean = ten_clean
+                else:
+                    return False, "Tài khoản vai trò bác sĩ bắt buộc phải cung cấp mã bác sĩ (ma_bac_si)!", None
+
+            if not la_ma_bac_si_hop_le(ma_bs_clean):
+                return False, f"Mã bác sĩ '{ma_bs_clean}' không hợp lệ (phải gồm đúng 9 chữ số)!", None
+
+            # Kiểm tra xem bác sĩ đã được cấp tài khoản nào chưa
+            tk_da_co = self.tim_theo_ma_bac_si(ma_bs_clean)
+            if tk_da_co:
+                return False, f"Bác sĩ có mã '{ma_bs_clean}' đã được cấp tài khoản '{tk_da_co.ten_dang_nhap}'!", None
+
+            # Kiểm tra xem bác sĩ có tồn tại trong hệ thống hay không (nếu có QuanLyBacSi)
+            if self.quan_ly_bac_si:
+                bs = self.quan_ly_bac_si.tim_theo_ma(ma_bs_clean)
+                if not bs:
+                    return False, f"Không tìm thấy bác sĩ có mã '{ma_bs_clean}' trong danh sách bác sĩ!", None
+        else:
+            ma_bs_clean = None
+
         try:
-            tai_khoan_moi = TaiKhoan.tao_moi(ten_clean, mat_khau, vai_tro)
+            tai_khoan_moi = TaiKhoan.tao_moi(ten_clean, mat_khau, vai_tro_clean, ma_bac_si=ma_bs_clean)
             self._danh_sach.append(tai_khoan_moi)
             if not self.luu_du_lieu():
                 self._danh_sach.pop()
@@ -147,7 +206,7 @@ class QuanLyTaiKhoan:
         return True, f"Đã mở khóa tài khoản '{tk.ten_dang_nhap}' thành công!"
 
     def dat_lai_mat_khau(self, ten, mat_khau_moi, nguoi_thuc_hien=None):
-        """Admin đặt lại mật khẩu cho một tài khoản (không cần biết mật khẩu cũ)."""
+        """Admin đặt lại mật khẩu cho một tài khoản mà không cần biết mật khẩu cũ."""
         if not self._la_admin(nguoi_thuc_hien):
             return False, "Quyền bị từ chối: Chỉ quản trị viên mới có quyền đặt lại mật khẩu!"
 

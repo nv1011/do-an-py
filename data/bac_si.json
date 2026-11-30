@@ -8,7 +8,11 @@
     "gioi_tinh": "Nam",
     "ngay_sinh": "1978-05-15",
     "sdt": "0903123456",
-    "lich_lam_viec": ["T2_SANG", "T4_SANG", "T6_SANG"],
+    "lich_lam_viec": [
+      "T2_SANG",
+      "T4_SANG",
+      "T6_SANG"
+    ],
     "luong_cb": 25000000
   },
   {
@@ -20,20 +24,12 @@
     "gioi_tinh": "Nữ",
     "ngay_sinh": "1988-11-20",
     "sdt": "0918765432",
-    "lich_lam_viec": ["T3_CHIEU", "T5_CHIEU", "T7_SANG"],
+    "lich_lam_viec": [
+      "T3_CHIEU",
+      "T5_CHIEU",
+      "T7_SANG"
+    ],
     "luong_cb": 18000000
-  },
-  {
-    "ma_dinh_danh": "020419003",
-    "ho_ten": "Trần Quang Vinh",
-    "dia_chi": "35 Lê Lợi",
-    "tinh_thanh": "TP.HCM",
-    "xa_phuong": "Phường Bến Nghé",
-    "gioi_tinh": "Nam",
-    "ngay_sinh": "1982-03-08",
-    "sdt": "0934567890",
-    "lich_lam_viec": ["T2_CHIEU", "T4_CHIEU", "T6_CHIEU"],
-    "luong_cb": 22000000
   },
   {
     "ma_dinh_danh": "030321004",
@@ -44,8 +40,28 @@
     "gioi_tinh": "Nam",
     "ngay_sinh": "1985-09-12",
     "sdt": "0945678901",
-    "lich_lam_viec": ["T3_SANG", "T5_SANG", "T7_CHIEU"],
+    "lich_lam_viec": [
+      "T3_SANG",
+      "T5_SANG",
+      "T7_CHIEU"
+    ],
     "luong_cb": 19000000
+  },
+  {
+    "ma_dinh_danh": "020419003",
+    "ho_ten": "Trần Quang Vinh",
+    "dia_chi": "35 Lê Lợi",
+    "tinh_thanh": "TP.HCM",
+    "xa_phuong": "Phường Bến Nghé",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1982-03-08",
+    "sdt": "0934567890",
+    "lich_lam_viec": [
+      "T2_CHIEU",
+      "T4_CHIEU",
+      "T6_CHIEU"
+    ],
+    "luong_cb": 22000000
   },
   {
     "ma_dinh_danh": "010518005",
@@ -56,7 +72,59 @@
     "gioi_tinh": "Nữ",
     "ngay_sinh": "1980-06-25",
     "sdt": "0976543210",
-    "lich_lam_viec": ["T2_SANG", "T3_SANG", "T5_SANG"],
+    "lich_lam_viec": [
+      "T2_SANG",
+      "T3_SANG",
+      "T5_SANG"
+    ],
     "luong_cb": 24000000
+  },
+  {
+    "ma_dinh_danh": "010706001",
+    "ho_ten": "Nguyễn Thị Ngân",
+    "dia_chi": "24 Lê Duẩn",
+    "tinh_thanh": "Khánh Hòa",
+    "xa_phuong": "Phường Phan Rang",
+    "gioi_tinh": "Nữ",
+    "ngay_sinh": "1976-10-01",
+    "sdt": "0894930462",
+    "lich_lam_viec": [
+      "T3_CHIEU",
+      "T4_CHIEU",
+      "T5_CHIEU"
+    ],
+    "luong_cb": 30000000
+  },
+  {
+    "ma_dinh_danh": "030812001",
+    "ho_ten": "Đỗ Ngọc Linh",
+    "dia_chi": "175 Nguyễn Trãi",
+    "tinh_thanh": "Thái Nguyên",
+    "xa_phuong": "Xã Phú Lạc",
+    "gioi_tinh": "Nữ",
+    "ngay_sinh": "1973-10-29",
+    "sdt": "0965570775",
+    "lich_lam_viec": [
+      "T3_SANG",
+      "T3_CHIEU",
+      "T6_CHIEU"
+    ],
+    "luong_cb": 19500000
+  },
+  {
+    "ma_dinh_danh": "010914001",
+    "ho_ten": "Huỳnh Quang Long",
+    "dia_chi": "37 Quang Trung",
+    "tinh_thanh": "Phú Thọ",
+    "xa_phuong": "Xã Thọ Văn",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1989-05-02",
+    "sdt": "0915781144",
+    "lich_lam_viec": [
+      "T2_CHIEU",
+      "T3_CHIEU",
+      "T6_SANG"
+    ],
+    "luong_cb": 26000000
   }
 ]
