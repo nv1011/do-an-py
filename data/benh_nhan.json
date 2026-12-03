@@ -10,7 +10,7 @@
     "sdt": "0393008366",
     "so_bhyt": "4015506732005",
     "email": "oanhn566@outlook.com",
-    "tien_su_benh": "Không có",
+    "tien_su_benh": "Hen suyễn",
     "nhom_mau": "A",
     "ngay_dang_ky": "2026-09-13"
   },
@@ -448,5 +448,20 @@
     "tien_su_benh": "Viêm da cơ địa",
     "nhom_mau": "O",
     "ngay_dang_ky": "2026-11-09"
+  },
+  {
+    "ma_dinh_danh": "03122026000001",
+    "ho_ten": "Trần Minh Tuấn",
+    "dia_chi": "awacddawa",
+    "tinh_thanh": "An Giang",
+    "xa_phuong": "Xã An Biên",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "2000-05-20",
+    "sdt": "0935123456",
+    "so_bhyt": "4019988776655",
+    "email": "",
+    "tien_su_benh": "Không có",
+    "nhom_mau": "Chưa rõ",
+    "ngay_dang_ky": "2026-12-03"
   }
 ]

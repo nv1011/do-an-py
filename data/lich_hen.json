@@ -78,5 +78,15 @@
     "thoi_luong": 45,
     "trang_thai": "Da_huy",
     "ly_do_kham": ""
+  },
+  {
+    "ma_lich_hen": "LH009",
+    "ma_benh_nhan": "13092026000001",
+    "ma_bac_si": "010914001",
+    "ngay_hen": "2026-12-03",
+    "gio_bat_dau": "08:00",
+    "thoi_luong": 30,
+    "trang_thai": "Cho_kham",
+    "ly_do_kham": ""
   }
 ]
