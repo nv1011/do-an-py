@@ -1,10 +1,14 @@
 from pathlib import Path
+import sys
 
 HOC_VI = {"01": "TS", "02": "ThS", "03": "BS"}
 
 hoc_vi = HOC_VI  # Alias tương thích ngược
 
-BASE_DIR = Path(__file__).resolve().parent
+if getattr(sys, "frozen", False):
+    BASE_DIR = Path(sys.executable).resolve().parent
+else:
+    BASE_DIR = Path(__file__).resolve().parent
 #  __file__: bien co san cua py = chua file path cua running file (o day la config.py)
 # boc string do thanh obj path
 # resolve(): bien doi thanh file path tuyet doi (remove .. and .)
