@@ -20,7 +20,6 @@ from datetime import datetime
 from pathlib import Path
 from config import DATA_DIR, BACKUP_DIR
 
-_THU_MUC_GOC = Path(__file__).resolve().parent.parent
 DATA_MAC_DINH = DATA_DIR
 BACKUP_MAC_DINH = BACKUP_DIR
 
