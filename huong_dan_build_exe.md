@@ -5,9 +5,9 @@ Mọi lệnh chạy trong **PowerShell**, tại **folder gốc** (nơi có `main
 
 ## 1. Nguyên tắc cần nhớ
 
-1. File `.exe` **không đọc lại** các file `.py` trong repo. Toàn bộ code được đóng băng vào `PhongKham.exe` và thư mục `_internal` lúc build. Sửa code xong mà không build lại thì exe vẫn chạy code cũ.
-2. Thư mục `data` thì ngược lại: ứng dụng đọc và ghi trực tiếp ở `data\` nằm **cạnh file exe**, không cần build lại khi đổi dữ liệu.
-3. `dist\` là thư mục dùng một lần. Lệnh build có cờ `--noconfirm` sẽ **xóa toàn bộ `dist\PhongKham` cũ** (kể cả `data` và `backup` đã chép vào đó). Dữ liệu thật luôn nằm trong `data\` của dự án, và phải chép lại sau mỗi lần build.
+1. File `.exe` **không đọc lại** các file `.py` trong repo. Toàn bộ code được đóng băng vào `PhongKham.exe` và folder `_internal` lúc build. Sửa code xong mà không build lại thì exe vẫn chạy code cũ.
+2. Folder `data` thì ngược lại: ứng dụng đọc và ghi trực tiếp ở `data\` nằm **cạnh file exe**, không cần build lại khi đổi dữ liệu.
+3. `dist\` là folder dùng một lần. Lệnh build có cờ `--noconfirm` sẽ **xóa toàn bộ `dist\PhongKham` cũ** (kể cả `data` và `backup` đã chép vào đó). Dữ liệu thật luôn nằm trong `data\` của dự án, và phải chép lại sau mỗi lần build.
 
 ## 2. Các loại thay đổi trong repo và việc cần làm
 
@@ -19,10 +19,10 @@ Mọi lệnh chạy trong **PowerShell**, tại **folder gốc** (nơi có `main
 | Tài nguyên đóng gói | Icon, ảnh khai báo trong `datas` của file `.spec` | Có | Sửa `PhongKham.spec`, build lại bằng spec |
 | Cấu hình build | Sửa `PhongKham.spec`, `build.ps1` | Có | Build lại |
 | Dữ liệu | File `.json` trong `data/` | Không | Chép vào `data\` cạnh exe (xem mục 7) |
-| Cấu trúc dữ liệu | Thêm hoặc đổi tên khóa JSON (ví dụ thêm trường vào `PhieuKham`) | Có (vì đổi code) | Build lại và tạo lại dữ liệu mẫu hoặc chuyển đổi dữ liệu cũ |
+| Data structure | Thêm hoặc đổi tên khóa JSON (ví dụ thêm trường vào `PhieuKham`) | Có (vì đổi code) | Build lại và tạo lại dữ liệu mẫu hoặc chuyển đổi dữ liệu cũ |
 | Tài liệu | `.md`, `docs/`, bảng kiểm thử, README | Không | Không làm gì, các file này không nằm trong exe |
 | Kiểm thử | Mọi file trong `tests/` | Không | Chạy test, không cần build |
-| Thư mục hệ thống | `.gitignore`, `.gitkeep`, `backup/` | Không | Không làm gì |
+| System folder | `.gitignore`, `.gitkeep`, `backup/` | Không | Không làm gì |
 
 ## 3. Chuẩn bị mã nguồn (làm một lần)
 
@@ -39,7 +39,7 @@ else:
     BASE_DIR = Path(__file__).resolve().parent
 ```
 
-- [ ] `services/json_store.py` lấy thư mục từ config, không tự tính từ `__file__`:
+- [ ] `services/json_store.py` lấy folder từ config, không tự tính từ `__file__`:
 
 ```python
 from config import DATA_DIR, BACKUP_DIR
@@ -65,10 +65,10 @@ python -m pip install -U pyinstaller
 python -m PyInstaller --version
 ```
 
-- Nếu dùng môi trường ảo, kích hoạt trước (`.\.venv\Scripts\Activate.ps1`) và cài, build trong cùng một môi trường.
+- Nếu dùng venv, activate trước (`.\.venv\Scripts\Activate.ps1`) và cài, build trong cùng một env.
 - Gọi bằng `python -m PyInstaller` (chữ P và I viết hoa) để không phụ thuộc biến môi trường PATH.
 
-## 5. File `build.ps1` (đặt ở thư mục gốc)
+## 5. File `build.ps1` (đặt ở folder gốc)
 
 ```powershell
 param([switch]$Console)
@@ -112,10 +112,10 @@ Bản nộp phải chứa bộ dữ liệu mẫu sạch, không chứa dữ li�
 ```powershell
 .\build.ps1 -Console
 ```
-Kết quả nằm ở `dist\PhongKham\` gồm `PhongKham.exe`, thư mục `_internal` và `data`. Thư mục `build\` và file `PhongKham.spec` cũng được tạo ra.
+Kết quả nằm ở `dist\PhongKham\` gồm `PhongKham.exe`, folder `_internal` và `data`. Folder `build\` và file `PhongKham.spec` cũng được tạo ra.
 
 ### Bước 4. Chạy thử exe đúng như người dùng
-Mở exe **từ một thư mục khác** để chắc nó không đọc nhầm dữ liệu trong dự án:
+Mở exe **từ một folder khác** để chắc nó không đọc nhầm dữ liệu trong dự án:
 
 ```powershell
 cd \
@@ -125,10 +125,10 @@ D:\hk3\python\do-an-py\dist\PhongKham\PhongKham.exe
 Kiểm tra:
 - [ ] Đăng nhập được, các tab hiển thị đủ.
 - [ ] Danh sách bệnh nhân, bác sĩ hiện ra (đọc được `data` cạnh exe).
-- [ ] Thêm một bệnh nhân, tắt rồi mở lại vẫn còn, file `dist\PhongKham\data\benh_nhan.json` đã thay đổi (không phải file trong thư mục dự án).
+- [ ] Thêm một bệnh nhân, tắt rồi mở lại vẫn còn, file `dist\PhongKham\data\benh_nhan.json` đã thay đổi (không phải file trong folder dự án).
 - [ ] Tab Thống kê và xuất báo cáo CSV hoạt động.
 
-Dữ liệu nhập thử ở bước này nằm trong `dist\` và sẽ bị xóa ở lần build sau. Muốn thử nhiều thì chép cả thư mục `dist\PhongKham` sang nơi khác (ví dụ `D:\thu_nghiem`) rồi chạy bản sao.
+Dữ liệu nhập thử ở bước này nằm trong `dist\` và sẽ bị xóa ở lần build sau. Muốn thử nhiều thì chép cả folder `dist\PhongKham` sang nơi khác (ví dụ `D:\thu_nghiem`) rồi chạy bản sao.
 
 ### Bước 5. Build bản cuối
 ```powershell
@@ -142,7 +142,7 @@ Chạy lại các mục kiểm tra ở bước 4. Nếu exe mở lên rồi tắ
 ```powershell
 Compress-Archive -Path dist\PhongKham -DestinationPath PhongKham_v1.0.zip
 ```
-Nén **cả thư mục** (có `.exe`, `_internal`, `data`), không gửi riêng file `.exe`. Đặt số phiên bản trong tên file để phân biệt các lần nộp.
+Nén **cả folder** (có `.exe`, `_internal`, `data`), không gửi riêng file `.exe`. Đặt số phiên bản trong tên file để phân biệt các lần nộp.
 
 ### Bước 8. Lưu vào Git
 - Thêm `build/` và `dist/` vào `.gitignore`; giữ `PhongKham.spec` và `build.ps1` trong repo.
@@ -150,7 +150,7 @@ Nén **cả thư mục** (có `.exe`, `_internal`, `data`), không gửi riêng 
 
 ## 7. Cập nhật bản đang chạy mà vẫn giữ dữ liệu
 
-Chỉ thay phần code, giữ nguyên `data\` và `backup\`. Đóng ứng dụng trước, rồi (thay `$dich` bằng thư mục đang dùng):
+Chỉ thay phần code, giữ nguyên `data\` và `backup\`. Đóng ứng dụng trước, rồi (thay `$dich` bằng folder đang dùng):
 
 ```powershell
 $dich = "D:\PhongKham_dang_dung"
@@ -160,19 +160,19 @@ Copy-Item dist\PhongKham\PhongKham.exe -Destination $dich -Force
 ```
 
 - Phải thay **cả `_internal` lẫn file `.exe`** từ cùng một lần build, và xóa `_internal` cũ trước để không lẫn file hai phiên bản.
-- Chỉ đổi file JSON trong `data\`: chép đúng file đó vào `data\` của bản đang chạy, **không** chép đè cả thư mục nếu đã có dữ liệu người dùng nhập.
+- Chỉ đổi file JSON trong `data\`: chép đúng file đó vào `data\` của bản đang chạy, **không** chép đè cả folder nếu đã có dữ liệu người dùng nhập.
 
 ## 8. Lỗi thường gặp
 
-| Hiện tượng | Nguyên nhân | Cách xử lý |
+| Problem | Reason | Resolution |
 |------------|-------------|------------|
-| `pyinstaller` không được nhận ra | Chưa cài hoặc thư mục `Scripts` không có trong PATH | Dùng `python -m pip install -U pyinstaller` và `python -m PyInstaller ...` |
+| `pyinstaller` không được nhận ra | Chưa cài hoặc folder `Scripts` không có trong PATH | Run `python -m pip install -U pyinstaller` và `python -m PyInstaller ...` |
 | Sửa `.py` nhưng exe vẫn như cũ | Chưa build lại, hoặc mở nhầm bản exe cũ | Chạy `.\build.ps1` rồi mở đúng `dist\PhongKham\PhongKham.exe` |
-| Build xong mà `data` trống hoặc mất | Build có `--noconfirm` xóa `dist\PhongKham`, quên chép lại `data` | Dùng `build.ps1`; chép lại `data` từ thư mục dự án |
+| Build xong mà `data` trống hoặc mất | Build có `--noconfirm` xóa `dist\PhongKham`, quên chép lại `data` | Dùng `build.ps1`; chép lại `data` từ folder dự án |
 | Dữ liệu ghi vào chỗ khác, hoặc đọc từ `_internal` | Còn đường dẫn tính từ `__file__` | Làm đủ mục 3, chạy lại `git grep -n "__file__"` |
 | Exe mở lên rồi tắt ngay | Lỗi lúc khởi động bị ẩn bởi `--windowed` | Build bằng `.\build.ps1 -Console` để đọc lỗi |
 | `ModuleNotFoundError` khi chạy exe | PyInstaller không tự tìm thấy module | Thêm `--hidden-import tên_module` hoặc khai báo `hiddenimports` trong spec |
-| Exe chạy trên máy khác thì lỗi | Chép riêng file `.exe`, thiếu `_internal` hoặc `data` | Gửi cả thư mục `PhongKham` (hoặc file zip) |
+| Exe chạy trên máy khác thì lỗi | Chép riêng file `.exe`, thiếu `_internal` hoặc `data` | Gửi cả folder `PhongKham` (hoặc file zip) |
 | Cờ `--windowed` không có tác dụng khi build từ spec | Khi build bằng `.spec`, các cờ dòng lệnh không còn tác dụng | Đặt `console=False` trong `EXE(...)` của file spec |
 | Diệt virus hoặc SmartScreen cảnh báo | File build bằng PyInstaller hay bị báo nhầm | Ghi chú trong báo cáo; thử thêm ngoại lệ khi demo |
 
@@ -182,5 +182,5 @@ Copy-Item dist\PhongKham\PhongKham.exe -Destination $dich -Force
 - [ ] Đã tạo dữ liệu mẫu sạch (bước 2) trước khi build bản cuối.
 - [ ] Build bằng `.\build.ps1` (không phải `-Console`) và đã thử lại exe.
 - [ ] `dist\PhongKham` có đủ `PhongKham.exe`, `_internal`, `data`.
-- [ ] File zip có số phiên bản, đã giải nén thử ở thư mục khác và chạy được.
+- [ ] File zip có số phiên bản, đã giải nén thử ở folder khác và chạy được.
 - [ ] `build/` và `dist/` nằm trong `.gitignore`.
