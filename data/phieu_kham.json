@@ -68,5 +68,3437 @@
     "ngay_tai_kham": "2026-10-26",
     "trang_thai_kham": "Hoan_thanh",
     "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK003",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000002",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2023-01-25",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2023-02-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK004",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2023-03-03",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK005",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2023-03-09",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2023-04-08",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK006",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2023-03-13",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK007",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "15092026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2023-04-03",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2023-04-17",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK008",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000002",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2023-07-02",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK009",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2023-08-12",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2023-09-11",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK010",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2023-08-14",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2023-08-28",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK011",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "02112026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2023-08-17",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2023-09-16",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK012",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "11102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2023-10-05",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2023-11-04",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK013",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2023-10-10",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK014",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2023-11-02",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2023-12-02",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK015",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07102026000001",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2023-11-10",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2023-12-10",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK016",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "04102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2023-11-23",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2023-11-30",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK017",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2024-02-10",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2024-02-17",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK018",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "15092026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2024-02-27",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK019",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2024-04-28",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2024-05-12",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK020",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "02112026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2024-05-06",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2024-06-05",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK021",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000002",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2024-05-09",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK022",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2024-05-10",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2024-05-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK023",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000002",
+    "ma_bac_si": "010714001",
+    "ngay_kham": "2024-05-19",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK024",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2024-06-03",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK025",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2024-06-04",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2024-06-11",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK026",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "17102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2024-06-10",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "Tật khúc xạ - Cận thị nhẹ",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước mắt nhân tạo Systane Ultra",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 1-2 giọt mỗi bên mắt x 3 lần/ngày"
+      }
+    ],
+    "loi_dan": "Cho mắt nghỉ 5 phút sau mỗi 45 phút nhìn màn hình, đo kính định kỳ",
+    "ngay_tai_kham": "2024-06-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK027",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "02112026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2024-06-20",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2024-07-04",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK028",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "21092026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2024-08-02",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2024-08-09",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK029",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000002",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2024-08-06",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2024-08-13",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK030",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2024-08-08",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2024-09-07",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK031",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "21092026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2024-08-16",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "Tật khúc xạ - Cận thị nhẹ",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước mắt nhân tạo Systane Ultra",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 1-2 giọt mỗi bên mắt x 3 lần/ngày"
+      }
+    ],
+    "loi_dan": "Cho mắt nghỉ 5 phút sau mỗi 45 phút nhìn màn hình, đo kính định kỳ",
+    "ngay_tai_kham": "2024-08-30",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK032",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2024-10-08",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2024-10-15",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK033",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2024-10-15",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "Tật khúc xạ - Cận thị nhẹ",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước mắt nhân tạo Systane Ultra",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 1-2 giọt mỗi bên mắt x 3 lần/ngày"
+      }
+    ],
+    "loi_dan": "Cho mắt nghỉ 5 phút sau mỗi 45 phút nhìn màn hình, đo kính định kỳ",
+    "ngay_tai_kham": "2024-10-22",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK034",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2024-10-20",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2024-11-19",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK035",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000002",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2024-11-06",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK036",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2024-11-19",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2024-12-19",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK037",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2024-12-01",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK038",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23092026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2024-12-16",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK039",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2024-12-23",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK040",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2025-01-05",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-02-04",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK041",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2025-02-15",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK042",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "010714001",
+    "ngay_kham": "2025-02-19",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-02-26",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK043",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "21092026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-02-27",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK044",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "04112026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-03-02",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-03-16",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK045",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2025-03-06",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK046",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000002",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2025-03-11",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-03-18",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK047",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-03-11",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-04-10",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK048",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-03-17",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK049",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "22102026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2025-03-18",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK050",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000002",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2025-03-19",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-03-26",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK051",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07112026000002",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-03-25",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-04-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK052",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-04-01",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK053",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000002",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-04-18",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK054",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2025-05-08",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-05-15",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK055",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "22102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2025-05-23",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-06-06",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK056",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000002",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-05-25",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-06-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK057",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-06-30",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-07-07",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK058",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "12102026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2025-07-02",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-08-01",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK059",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23092026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2025-07-16",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-08-15",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK060",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "21092026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-08-03",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-08-17",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK061",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "30092026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-08-20",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK062",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000002",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2025-08-27",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-09-10",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK063",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2025-09-02",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2025-09-16",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK064",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-09-04",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-10-04",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK065",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2025-09-07",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-09-14",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK066",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "04102026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2025-09-17",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-09-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK067",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "21092026000001",
+    "ma_bac_si": "010714001",
+    "ngay_kham": "2025-09-17",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-09-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK068",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000002",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2025-09-17",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2025-10-01",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK069",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-09-20",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-10-20",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK070",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "02112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2025-10-05",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK071",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-10-11",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-10-18",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK072",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000002",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2025-11-13",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK073",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2025-11-16",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2025-11-30",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK074",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "30092026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2025-12-11",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2025-12-18",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK075",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "17102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-01-02",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2026-01-09",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK076",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "25092026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2026-01-19",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "Tật khúc xạ - Cận thị nhẹ",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước mắt nhân tạo Systane Ultra",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 1-2 giọt mỗi bên mắt x 3 lần/ngày"
+      }
+    ],
+    "loi_dan": "Cho mắt nghỉ 5 phút sau mỗi 45 phút nhìn màn hình, đo kính định kỳ",
+    "ngay_tai_kham": "2026-02-02",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK077",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-02-24",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2026-03-26",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK078",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000002",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-03-04",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK079",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "04112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-03-09",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2026-04-08",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK080",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-03-13",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK081",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-03-30",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2026-04-29",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK082",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "28102026000001",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2026-04-16",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK083",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000001",
+    "ma_bac_si": "030521001",
+    "ngay_kham": "2026-04-20",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2026-04-27",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK084",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-05-11",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK085",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "30092026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-06-01",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "Tật khúc xạ - Cận thị nhẹ",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước mắt nhân tạo Systane Ultra",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 1-2 giọt mỗi bên mắt x 3 lần/ngày"
+      }
+    ],
+    "loi_dan": "Cho mắt nghỉ 5 phút sau mỗi 45 phút nhìn màn hình, đo kính định kỳ",
+    "ngay_tai_kham": "2026-06-08",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK086",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "30092026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2026-06-17",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2026-06-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK087",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-06-27",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2026-07-11",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK088",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000002",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2026-07-03",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK089",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07112026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-07-11",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK090",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000002",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-07-14",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2026-08-13",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK091",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2026-07-18",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "Viêm ống tai ngoài cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Ofloxacin 0.3% nhỏ tai",
+        "don_vi": "Lọ",
+        "so_luong": 1,
+        "cach_dung": "Nhỏ 3 giọt vào tai trái x 2 lần/ngày"
+      },
+      {
+        "ten_thuoc": "Ibuprofen 400mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên sau ăn khi đau nhiều"
+      }
+    ],
+    "loi_dan": "Giữ tai khô ráo, không dùng tăm bông ngoáy sâu vào ống tai",
+    "ngay_tai_kham": "2026-08-17",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK092",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000001",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2026-08-01",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2026-08-31",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK093",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "23102026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-08-22",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK094",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "01102026000001",
+    "ma_bac_si": "010706001",
+    "ngay_kham": "2026-08-25",
+    "trieu_chung": "Đau rát vùng thượng vị, đầy hơi, ợ chua sau bữa ăn",
+    "chan_doan": "Viêm dạ dày cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Esomeprazole 40mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên trước ăn sáng 30 phút"
+      },
+      {
+        "ten_thuoc": "Phosphalugel",
+        "don_vi": "Gói",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 gói khi đau hoặc sau ăn 2 giờ"
+      }
+    ],
+    "loi_dan": "Tránh đồ cay nóng, cà phê, rượu bia; ăn đúng giờ",
+    "ngay_tai_kham": "2026-09-24",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK095",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "22102026000001",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2026-09-06",
+    "trieu_chung": "Trẻ sốt nhẹ 38.2 độ C, ho khan, chảy nước mũi trong",
+    "chan_doan": "Viêm đường hô hấp trên",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV004",
+        "ten_dich_vu": "Khám chuyên khoa Nhi",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Hapacol 250mg",
+        "don_vi": "Gói",
+        "so_luong": 10,
+        "cach_dung": "Pha 1 gói với nước ấm khi sốt >= 38.5 độ C"
+      },
+      {
+        "ten_thuoc": "Siro Prospan",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Uống 5ml x 2 lần/ngày"
+      }
+    ],
+    "loi_dan": "Giữ ấm cổ ngực cho trẻ, tái khám ngay nếu sốt cao liên tục",
+    "ngay_tai_kham": "2026-10-06",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK096",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "20092026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-10-10",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK097",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "09112026000001",
+    "ma_bac_si": "010914001",
+    "ngay_kham": "2026-10-12",
+    "trieu_chung": "Đau đầu âm ỉ, chóng mặt nhẹ, huyết áp đo 145/90 mmHg",
+    "chan_doan": "Tăng huyết áp độ 1",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Amlodipine 5mg",
+        "don_vi": "Viên",
+        "so_luong": 30,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Giảm muối trong khẩu phần ăn, theo dõi huyết áp hằng ngày",
+    "ngay_tai_kham": "2026-11-11",
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK098",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "19102026000002",
+    "ma_bac_si": "030812001",
+    "ngay_kham": "2026-10-16",
+    "trieu_chung": "Mệt mỏi, ăn uống kém, kiểm tra sức khỏe tổng quát định kỳ",
+    "chan_doan": "Rối loạn tiêu hóa nhẹ / Sức khỏe ổn định",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV001",
+        "ten_dich_vu": "Khám lâm sàng nội khoa",
+        "don_gia": 150000,
+        "so_luong": 1
+      },
+      {
+        "ma_dich_vu": "DV003",
+        "ten_dich_vu": "Siêu âm bụng tổng quát",
+        "don_gia": 200000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Enervon-C",
+        "don_vi": "Viên",
+        "so_luong": 20,
+        "cach_dung": "Uống 1 viên buổi sáng sau ăn"
+      }
+    ],
+    "loi_dan": "Ngủ đủ giấc, tập thể dục nhẹ 30 phút mỗi ngày",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK099",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07112026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-11-07",
+    "trieu_chung": "Đau họng, nuốt vướng, nghẹt mũi, khàn tiếng 3 ngày",
+    "chan_doan": "Viêm họng - mũi cấp",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Augmentin 625mg",
+        "don_vi": "Viên",
+        "so_luong": 14,
+        "cach_dung": "Uống 1 viên x 2 lần/ngày sau ăn"
+      },
+      {
+        "ten_thuoc": "Paracetamol 500mg",
+        "don_vi": "Viên",
+        "so_luong": 10,
+        "cach_dung": "Uống 1 viên khi sốt trên 38.5 độ C"
+      }
+    ],
+    "loi_dan": "Súc họng nước muối sinh lý, uống nhiều nước ấm",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK100",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "07102026000001",
+    "ma_bac_si": "020512001",
+    "ngay_kham": "2026-11-11",
+    "trieu_chung": "Ê buốt răng khi ăn đồ lạnh, mảng bám vôi răng nhiều",
+    "chan_doan": "Viêm nướu do cao răng",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV005",
+        "ten_dich_vu": "Lấy cao răng siêu âm",
+        "don_gia": 180000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [
+      {
+        "ten_thuoc": "Nước súc miệng Kin Gingival",
+        "don_vi": "Chai",
+        "so_luong": 1,
+        "cach_dung": "Súc miệng 15ml x 2 lần/ngày sau đánh răng"
+      }
+    ],
+    "loi_dan": "Chải răng đúng cách 2 lần/ngày, lấy cao răng định kỳ 6 tháng",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Hoan_thanh",
+    "trang_thai_thanh_toan": "Da_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK101",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "17102026000001",
+    "ma_bac_si": "030521002",
+    "ngay_kham": "2026-11-23",
+    "trieu_chung": "Ù tai trái, đau nhức tai sau khi bơi",
+    "chan_doan": "",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV002",
+        "ten_dich_vu": "Nội soi Tai Mũi Họng",
+        "don_gia": 250000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [],
+    "loi_dan": "",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Dang_kham",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
+  },
+  {
+    "ma_phieu_kham": "PK102",
+    "ma_lich_hen": null,
+    "ma_benh_nhan": "13092026000002",
+    "ma_bac_si": "010203001",
+    "ngay_kham": "2026-11-27",
+    "trieu_chung": "Nhìn xa mờ, mỏi mắt khi làm việc với máy tính kéo dài",
+    "chan_doan": "",
+    "danh_sach_dich_vu": [
+      {
+        "ma_dich_vu": "DV006",
+        "ten_dich_vu": "Đo khúc xạ và khám mắt",
+        "don_gia": 120000,
+        "so_luong": 1
+      }
+    ],
+    "don_thuoc": [],
+    "loi_dan": "",
+    "ngay_tai_kham": null,
+    "trang_thai_kham": "Dang_kham",
+    "trang_thai_thanh_toan": "Chua_thanh_toan"
   }
 ]
