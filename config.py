@@ -34,6 +34,7 @@ THOI_LUONG_KHAM_MAC_DINH = 30
 
 VAI_TRO_ADMIN = "admin"
 VAI_TRO_LE_TAN = "le_tan"
+VAI_TRO_BAC_SI = "bac_si"
 
 TIEU_DE_APP = "Quản lý phòng khám"
 

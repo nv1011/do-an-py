@@ -1,130 +1,130 @@
 [
   {
-    "ma_dinh_danh": "010914001",
-    "ho_ten": "Huỳnh Quang Long",
-    "dia_chi": "37 Quang Trung",
-    "tinh_thanh": "Phú Thọ",
-    "xa_phuong": "Xã Thọ Văn",
+    "ma_dinh_danh": "031023001",
+    "ho_ten": "Lý Thanh Thành",
+    "dia_chi": "163 Lê Lợi",
+    "tinh_thanh": "Khánh Hòa",
+    "xa_phuong": "Phường Đô Vinh",
     "gioi_tinh": "Nam",
-    "ngay_sinh": "1989-05-02",
-    "sdt": "0915781144",
-    "lich_lam_viec": [
-      "T2_CHIEU",
-      "T3_CHIEU",
-      "T6_SANG"
-    ],
-    "luong_cb": 26000000
-  },
-  {
-    "ma_dinh_danh": "020512001",
-    "ho_ten": "Nguyễn Văn Dũng",
-    "dia_chi": "67 Hùng Vương",
-    "tinh_thanh": "Quảng Ninh",
-    "xa_phuong": "Phường Đông Mai",
-    "gioi_tinh": "Nam",
-    "ngay_sinh": "1981-12-15",
-    "sdt": "0822041849",
-    "lich_lam_viec": [
-      "T2_CHIEU",
-      "T5_SANG",
-      "T6_SANG"
-    ],
-    "luong_cb": 22500000
-  },
-  {
-    "ma_dinh_danh": "010203001",
-    "ho_ten": "Huỳnh Minh Long",
-    "dia_chi": "2 Lê Lợi",
-    "tinh_thanh": "Quảng Trị",
-    "xa_phuong": "Xã Vĩnh Hoàng",
-    "gioi_tinh": "Nam",
-    "ngay_sinh": "1966-04-20",
-    "sdt": "0585658751",
-    "lich_lam_viec": [
-      "T2_CHIEU",
-      "T4_CHIEU",
-      "T6_SANG"
-    ],
-    "luong_cb": 30000000
-  },
-  {
-    "ma_dinh_danh": "030812001",
-    "ho_ten": "Đỗ Ngọc Linh",
-    "dia_chi": "175 Nguyễn Trãi",
-    "tinh_thanh": "Thái Nguyên",
-    "xa_phuong": "Xã Phú Lạc",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1973-10-29",
-    "sdt": "0965570775",
+    "ngay_sinh": "1995-10-24",
+    "sdt": "0382510452",
     "lich_lam_viec": [
       "T3_SANG",
       "T3_CHIEU",
-      "T6_CHIEU"
+      "T7_CHIEU"
+    ],
+    "luong_cb": 17750000
+  },
+  {
+    "ma_dinh_danh": "020114001",
+    "ho_ten": "Vũ Gia Hiếu",
+    "dia_chi": "127 Quang Trung",
+    "tinh_thanh": "Đà Nẵng",
+    "xa_phuong": "Xã Việt An",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1989-06-20",
+    "sdt": "0709755933",
+    "lich_lam_viec": [
+      "T4_SANG",
+      "T4_CHIEU",
+      "T6_SANG"
+    ],
+    "luong_cb": 23500000
+  },
+  {
+    "ma_dinh_danh": "010321001",
+    "ho_ten": "Trần Hữu Quân",
+    "dia_chi": "28 Lý Thường Kiệt",
+    "tinh_thanh": "Lạng Sơn",
+    "xa_phuong": "Xã Na Sầm",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1994-03-12",
+    "sdt": "0821814935",
+    "lich_lam_viec": [
+      "T4_SANG",
+      "T5_CHIEU",
+      "T7_CHIEU"
+    ],
+    "luong_cb": 25750000
+  },
+  {
+    "ma_dinh_danh": "020312001",
+    "ho_ten": "Võ Minh Tuấn",
+    "dia_chi": "66 Hoàng Diệu",
+    "tinh_thanh": "Quảng Trị",
+    "xa_phuong": "Xã Kim Điền",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1986-08-31",
+    "sdt": "0782465841",
+    "lich_lam_viec": [
+      "T2_SANG",
+      "T4_CHIEU",
+      "T5_SANG"
+    ],
+    "luong_cb": 24000000
+  },
+  {
+    "ma_dinh_danh": "020103001",
+    "ho_ten": "Hồ Hồng Hà",
+    "dia_chi": "12 Kim Mã",
+    "tinh_thanh": "Hải Phòng",
+    "xa_phuong": "Phường Nhị Chiểu",
+    "gioi_tinh": "Nữ",
+    "ngay_sinh": "1976-04-19",
+    "sdt": "0810500485",
+    "lich_lam_viec": [
+      "T2_SANG",
+      "T3_SANG",
+      "T4_SANG"
+    ],
+    "luong_cb": 24000000
+  },
+  {
+    "ma_dinh_danh": "030414001",
+    "ho_ten": "Nguyễn Gia Khải",
+    "dia_chi": "3 Lạch Tray",
+    "tinh_thanh": "Lai Châu",
+    "xa_phuong": "Xã Mường Tè",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1983-04-30",
+    "sdt": "0907982582",
+    "lich_lam_viec": [
+      "T2_CHIEU",
+      "T4_CHIEU",
+      "T7_SANG"
     ],
     "luong_cb": 19500000
   },
   {
-    "ma_dinh_danh": "030521001",
-    "ho_ten": "Huỳnh Ngọc Vy",
-    "dia_chi": "4 Hai Bà Trưng",
-    "tinh_thanh": "Hưng Yên",
-    "xa_phuong": "Phường Đường Hào",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1982-10-27",
-    "sdt": "0945654867",
+    "ma_dinh_danh": "020919001",
+    "ho_ten": "Nguyễn Đức Huy",
+    "dia_chi": "86 Lạch Tray",
+    "tinh_thanh": "Vĩnh Long",
+    "xa_phuong": "Xã Tân Long Hội",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1988-09-06",
+    "sdt": "0359997200",
     "lich_lam_viec": [
-      "T2_SANG",
       "T2_CHIEU",
-      "T3_CHIEU"
-    ],
-    "luong_cb": 19250000
-  },
-  {
-    "ma_dinh_danh": "010706001",
-    "ho_ten": "Nguyễn Thị Ngân",
-    "dia_chi": "24 Lê Duẩn",
-    "tinh_thanh": "Khánh Hòa",
-    "xa_phuong": "Phường Phan Rang",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1976-10-01",
-    "sdt": "0894930462",
-    "lich_lam_viec": [
-      "T3_CHIEU",
-      "T4_CHIEU",
-      "T5_CHIEU"
-    ],
-    "luong_cb": 30000000
-  },
-  {
-    "ma_dinh_danh": "030521002",
-    "ho_ten": "Trần Phương Nhung",
-    "dia_chi": "51 Lê Duẩn",
-    "tinh_thanh": "Quảng Trị",
-    "xa_phuong": "Xã Hoàn Lão",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1988-08-05",
-    "sdt": "0836851918",
-    "lich_lam_viec": [
-      "T3_SANG",
-      "T4_CHIEU",
+      "T6_SANG",
       "T7_CHIEU"
     ],
-    "luong_cb": 18750000
+    "luong_cb": 21250000
   },
   {
-    "ma_dinh_danh": "010714001",
-    "ho_ten": "Vũ Thị Hạnh",
-    "dia_chi": "72 Nguyễn Tri Phương",
-    "tinh_thanh": "Hải Phòng",
-    "xa_phuong": "Phường Bắc An Phụ",
+    "ma_dinh_danh": "020313001",
+    "ho_ten": "Đỗ Thanh Mai",
+    "dia_chi": "118 Trần Hưng Đạo",
+    "tinh_thanh": "Vĩnh Long",
+    "xa_phuong": "Xã Hiệp Mỹ",
     "gioi_tinh": "Nữ",
-    "ngay_sinh": "1975-06-22",
-    "sdt": "0336253658",
+    "ngay_sinh": "1984-03-07",
+    "sdt": "0970689337",
     "lich_lam_viec": [
-      "T3_CHIEU",
+      "T4_CHIEU",
       "T5_SANG",
-      "T6_CHIEU"
+      "T5_CHIEU"
     ],
-    "luong_cb": 27000000
+    "luong_cb": 24250000
   }
 ]
