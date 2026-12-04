@@ -1,4 +1,5 @@
 """Cửa sổ chính: Menu + Notebook + thanh trạng thái."""
+
 import tkinter as tk
 from tkinter import ttk, messagebox
 
@@ -8,17 +9,25 @@ from services.quan_ly_bac_si import QuanLyBacSi
 from services.quan_ly_benh_nhan import QuanLyBenhNhan
 from services.quan_ly_lich_hen import QuanLyLichHen
 from services.quan_ly_tai_khoan import QuanLyTaiKhoan
+from services.quan_ly_phieu_kham import QuanLyPhieuKham
+from services.thong_ke import ThongKe
 from views.tab_benh_nhan import TabBenhNhan
 from views.tai_khoan_dialog import DialogDoiMatKhau, DialogTaoTaiKhoan
 from views.tab_lich_hen import TabLichHen
 from views.tab_phieu_kham import TabPhieuKham
 from views.tab_thong_ke import TabThongKe
-from views.du_lieu_gia import QuanLyPhieuKhamGia, ThongKeGia
 
 
 class MainWindow(tk.Tk):
-    def __init__(self, ten_dang_nhap, vai_tro, ql_benh_nhan=None, ql_bac_si=None,
-                 ql_lich_hen=None, ql_tai_khoan=None):
+    def __init__(
+        self,
+        ten_dang_nhap,
+        vai_tro,
+        ql_benh_nhan=None,
+        ql_bac_si=None,
+        ql_lich_hen=None,
+        ql_tai_khoan=None,
+    ):
         super().__init__()
         self.ten_dang_nhap = ten_dang_nhap
         self.vai_tro = vai_tro
@@ -75,33 +84,52 @@ class MainWindow(tk.Tk):
 
         for ten in config.DANH_SACH_TAB:
             if ten == "Thống kê" and self.vai_tro != "admin":
-                continue   # lễ tân không xem thống kê
+                continue  # lễ tân không xem thống kê
             frame = ttk.Frame(self.notebook)
             self.notebook.add(frame, text=ten)
             self.tabs[ten] = frame
 
-        TabBenhNhan(self.tabs["Bệnh nhân"], thong_bao=self.trang_thai.set,
-                   vai_tro=self.vai_tro, quan_ly=self.ql_benh_nhan).pack(fill="both", expand=True)
+        TabBenhNhan(
+            self.tabs["Bệnh nhân"],
+            thong_bao=self.trang_thai.set,
+            vai_tro=self.vai_tro,
+            quan_ly=self.ql_benh_nhan,
+        ).pack(fill="both", expand=True)
 
-        TabLichHen(self.tabs["Lịch hẹn"], thong_bao=self.trang_thai.set, vai_tro=self.vai_tro,
-                   ql_benh_nhan=self.ql_benh_nhan, ql_bac_si=self.ql_bac_si,
-                   ql_lich_hen=self.ql_lich_hen).pack(fill="both", expand=True)
+        TabLichHen(
+            self.tabs["Lịch hẹn"],
+            thong_bao=self.trang_thai.set,
+            vai_tro=self.vai_tro,
+            ql_benh_nhan=self.ql_benh_nhan,
+            ql_bac_si=self.ql_bac_si,
+            ql_lich_hen=self.ql_lich_hen,
+        ).pack(fill="both", expand=True)
 
-        # NỐI A: thay QuanLyPhieuKhamGia, ThongKeGia bằng QuanLyPhieuKham, ThongKe khi A xong
-        self.ql_phieu = QuanLyPhieuKhamGia()
+        # Thay QuanLyPhieuKhamGia bằng QuanLyPhieuKham để dùng dữ liệu thật từ data/phieu_kham.json
+        self.ql_phieu = QuanLyPhieuKham()
         self.tab_phieu_kham = TabPhieuKham(
-            self.tabs["Phiếu khám"], thong_bao=self.trang_thai.set, vai_tro=self.vai_tro,
-            quan_ly=self.ql_phieu, ql_benh_nhan=self.ql_benh_nhan, ql_bac_si=self.ql_bac_si)
+            self.tabs["Phiếu khám"],
+            thong_bao=self.trang_thai.set,
+            vai_tro=self.vai_tro,
+            quan_ly=self.ql_phieu,
+            ql_benh_nhan=self.ql_benh_nhan,
+            ql_bac_si=self.ql_bac_si,
+        )
         self.tab_phieu_kham.pack(fill="both", expand=True)
 
         self.tab_thong_ke = None
         if "Thống kê" in self.tabs:
+            thong_ke_service = ThongKe(
+                ql_phieu_kham=self.ql_phieu,
+                ql_bac_si=self.ql_bac_si,
+            )
+            self.notebook.bind("<<NotebookTabChanged>>", self._khi_doi_tab)
             self.tab_thong_ke = TabThongKe(
-                self.tabs["Thống kê"], thong_bao=self.trang_thai.set,
-                thong_ke=ThongKeGia(self.ql_phieu, self.ql_bac_si))
+                self.tabs["Thống kê"],
+                thong_bao=self.trang_thai.set,
+                thong_ke=thong_ke_service,
+            )
             self.tab_thong_ke.pack(fill="both", expand=True)
-
-        self.notebook.bind("<<NotebookTabChanged>>", self._khi_doi_tab)
 
     def _khi_doi_tab(self, _e=None):
         ten = self.notebook.tab(self.notebook.select(), "text")
@@ -117,7 +145,11 @@ class MainWindow(tk.Tk):
     # ---------- Thanh trạng thái ----------
     def _tao_thanh_trang_thai(self):
         ttk.Label(
-            self, textvariable=self.trang_thai, relief="sunken", anchor="w", padding=(8, 3)
+            self,
+            textvariable=self.trang_thai,
+            relief="sunken",
+            anchor="w",
+            padding=(8, 3),
         ).pack(side="bottom", fill="x")
 
     # ---------- Lệnh ----------
@@ -126,7 +158,9 @@ class MainWindow(tk.Tk):
 
     def _gioi_thieu(self):
         messagebox.showinfo(
-            config.TIEU_DE_APP, "Ứng dụng quản lý phòng khám nhỏ\nPython + Tkinter", parent=self
+            config.TIEU_DE_APP,
+            "Ứng dụng quản lý phòng khám nhỏ\nPython + Tkinter",
+            parent=self,
         )
 
     def doi_mat_khau(self):
@@ -136,11 +170,15 @@ class MainWindow(tk.Tk):
         DialogTaoTaiKhoan(self, self.ql_tai_khoan, self.ten_dang_nhap)
 
     def dang_xuat(self):
-        if messagebox.askyesno(config.TIEU_DE_APP, "Bạn có chắc muốn đăng xuất?", parent=self):
+        if messagebox.askyesno(
+            config.TIEU_DE_APP, "Bạn có chắc muốn đăng xuất?", parent=self
+        ):
             self.ket_thuc = "dang_xuat"
             self.destroy()
 
     def thoat(self):
-        if messagebox.askyesno(config.TIEU_DE_APP, "Bạn có chắc muốn thoát?", parent=self):
+        if messagebox.askyesno(
+            config.TIEU_DE_APP, "Bạn có chắc muốn thoát?", parent=self
+        ):
             self.ket_thuc = "thoat"
             self.destroy()

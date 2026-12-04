@@ -9,6 +9,7 @@
   file cũ không bao giờ bị ghi dở khi mất điện/tắt ngang.
 - Sao lưu có dấu thời gian -> tự dọn dẹp, chỉ giữ `giu_toi_da` bản mới nhất cho mỗi file.
 """
+
 import json
 import logging
 import os
@@ -17,16 +18,18 @@ import shutil
 import tempfile
 from datetime import datetime
 from pathlib import Path
+from config import DATA_DIR, BACKUP_DIR
 
-_THU_MUC_GOC = Path(__file__).resolve().parent.parent
-DATA_MAC_DINH = _THU_MUC_GOC / "data"
-BACKUP_MAC_DINH = _THU_MUC_GOC / "backup"
+DATA_MAC_DINH = DATA_DIR
+BACKUP_MAC_DINH = BACKUP_DIR
 
 log = logging.getLogger(__name__)
 
 
 class JsonStore:
-    def __init__(self, thu_muc_data=DATA_MAC_DINH, thu_muc_backup=BACKUP_MAC_DINH, giu_toi_da=10):
+    def __init__(
+        self, thu_muc_data=DATA_MAC_DINH, thu_muc_backup=BACKUP_MAC_DINH, giu_toi_da=10
+    ):
         self.thu_muc_data = Path(thu_muc_data)
         self.thu_muc_backup = Path(thu_muc_backup)
         self.giu_toi_da = giu_toi_da
@@ -68,10 +71,15 @@ class JsonStore:
             du_lieu = json.loads(noi_dung)
         except json.JSONDecodeError as e:
             return self._xu_ly_file_hong(
-                duong_dan, f"sai định dạng JSON (dòng {e.lineno}, cột {e.colno})")
+                duong_dan, f"sai định dạng JSON (dòng {e.lineno}, cột {e.colno})"
+            )
 
-        if not isinstance(du_lieu, list) or not all(isinstance(p, dict) for p in du_lieu):
-            return self._xu_ly_file_hong(duong_dan, "phải là một danh sách các đối tượng")
+        if not isinstance(du_lieu, list) or not all(
+            isinstance(p, dict) for p in du_lieu
+        ):
+            return self._xu_ly_file_hong(
+                duong_dan, "phải là một danh sách các đối tượng"
+            )
         return du_lieu
 
     def doc(self, duong_dan, mac_dinh=None):
@@ -92,12 +100,13 @@ class JsonStore:
         try:
             duong_dan.parent.mkdir(parents=True, exist_ok=True)
             fd, file_tam = tempfile.mkstemp(
-                dir=duong_dan.parent, prefix=duong_dan.stem + "_", suffix=".tmp")
+                dir=duong_dan.parent, prefix=duong_dan.stem + "_", suffix=".tmp"
+            )
             with os.fdopen(fd, "w", encoding="utf-8") as f:
                 json.dump(du_lieu, f, ensure_ascii=False, indent=2)
                 f.flush()
                 os.fsync(f.fileno())
-            os.replace(file_tam, duong_dan)       # đổi tên nguyên tử, ghi đè file cũ
+            os.replace(file_tam, duong_dan)  # đổi tên nguyên tử, ghi đè file cũ
             return True
         except (OSError, TypeError, ValueError) as e:
             self._ghi_loi(f"Không ghi được {duong_dan.name}: {e}")
@@ -145,9 +154,12 @@ class JsonStore:
         try:
             self.thu_muc_backup.mkdir(parents=True, exist_ok=True)
             ban_sao = self.thu_muc_backup / (
-                f"{duong_dan.stem}_HONG_{self._dau_thoi_gian()}{duong_dan.suffix}")
+                f"{duong_dan.stem}_HONG_{self._dau_thoi_gian()}{duong_dan.suffix}"
+            )
             shutil.copy2(duong_dan, ban_sao)
-            thong_diep += f" Đã lưu bản sao tại {ban_sao.name}, tạm dùng danh sách rỗng."
+            thong_diep += (
+                f" Đã lưu bản sao tại {ban_sao.name}, tạm dùng danh sách rỗng."
+            )
         except OSError as e:
             thong_diep += f" Không lưu được bản sao ({e}), tạm dùng danh sách rỗng."
         self._ghi_loi(thong_diep)
@@ -156,10 +168,13 @@ class JsonStore:
     def _don_ban_sao_cu(self, nguon, thu_muc):
         """Chỉ giữ `giu_toi_da` bản sao mới nhất của file nguồn (không đụng tới bản *_HONG_*)."""
         mau = re.compile(
-            rf"^{re.escape(nguon.stem)}_\d{{8}}_\d{{6}}_\d{{6}}{re.escape(nguon.suffix)}$")
+            rf"^{re.escape(nguon.stem)}_\d{{8}}_\d{{6}}_\d{{6}}{re.escape(nguon.suffix)}$"
+        )
         try:
-            cac_ban = sorted(p for p in thu_muc.iterdir() if p.is_file() and mau.match(p.name))
-            for cu in cac_ban[:-self.giu_toi_da] if self.giu_toi_da > 0 else cac_ban:
+            cac_ban = sorted(
+                p for p in thu_muc.iterdir() if p.is_file() and mau.match(p.name)
+            )
+            for cu in cac_ban[: -self.giu_toi_da] if self.giu_toi_da > 0 else cac_ban:
                 try:
                     cu.unlink()
                 except OSError:
