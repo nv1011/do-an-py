@@ -88,5 +88,25 @@
     "thoi_luong": 30,
     "trang_thai": "Cho_kham",
     "ly_do_kham": ""
+  },
+  {
+    "ma_lich_hen": "LH010",
+    "ma_benh_nhan": "05102026000001",
+    "ma_bac_si": "031023001",
+    "ngay_hen": "2026-12-31",
+    "gio_bat_dau": "08:00",
+    "thoi_luong": 30,
+    "trang_thai": "Cho_kham",
+    "ly_do_kham": ""
+  },
+  {
+    "ma_lich_hen": "LH011",
+    "ma_benh_nhan": "24112026000001",
+    "ma_bac_si": "020103001",
+    "ngay_hen": "2027-04-22",
+    "gio_bat_dau": "08:00",
+    "thoi_luong": 30,
+    "trang_thai": "Cho_kham",
+    "ly_do_kham": ""
   }
 ]
