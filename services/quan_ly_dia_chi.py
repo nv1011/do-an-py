@@ -5,8 +5,9 @@ import orjson
 import requests
 
 from services.api_dia_chi import goi_api
+from config import FILE_TINH_THANH
 
-JSON_FILE_PATH = Path(__file__).resolve().parent.parent / "data" / "tinh_thanh.json"
+JSON_FILE_PATH = FILE_TINH_THANH
 TEN_RUT_GON = {"Hồ Chí Minh": "TP.HCM"}
 SO_LAN_THU = 3
 GIAY_CHO_KHI_BI_GIOI_HAN = 20

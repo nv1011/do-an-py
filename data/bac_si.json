@@ -57,11 +57,27 @@
     "ngay_sinh": "1982-03-08",
     "sdt": "0934567890",
     "lich_lam_viec": [
-      "T2_CHIEU",
-      "T4_CHIEU",
-      "T6_CHIEU"
+      "T4_SANG",
+      "T5_CHIEU",
+      "T7_CHIEU"
     ],
-    "luong_cb": 22000000
+    "luong_cb": 25750000
+  },
+  {
+    "ma_dinh_danh": "020312001",
+    "ho_ten": "Võ Minh Tuấn",
+    "dia_chi": "66 Hoàng Diệu",
+    "tinh_thanh": "Quảng Trị",
+    "xa_phuong": "Xã Kim Điền",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1986-08-31",
+    "sdt": "0782465841",
+    "lich_lam_viec": [
+      "T2_SANG",
+      "T4_CHIEU",
+      "T5_SANG"
+    ],
+    "luong_cb": 24000000
   },
   {
     "ma_dinh_danh": "010518005",
@@ -78,38 +94,39 @@
       "T5_SANG"
     ],
     "luong_cb": 24000000
+    "luong_cb": 24000000
   },
   {
-    "ma_dinh_danh": "010706001",
-    "ho_ten": "Nguyễn Thị Ngân",
-    "dia_chi": "24 Lê Duẩn",
-    "tinh_thanh": "Khánh Hòa",
-    "xa_phuong": "Phường Phan Rang",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1976-10-01",
-    "sdt": "0894930462",
+    "ma_dinh_danh": "030414001",
+    "ho_ten": "Nguyễn Gia Khải",
+    "dia_chi": "3 Lạch Tray",
+    "tinh_thanh": "Lai Châu",
+    "xa_phuong": "Xã Mường Tè",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1983-04-30",
+    "sdt": "0907982582",
     "lich_lam_viec": [
-      "T3_CHIEU",
+      "T2_CHIEU",
       "T4_CHIEU",
-      "T5_CHIEU"
-    ],
-    "luong_cb": 30000000
-  },
-  {
-    "ma_dinh_danh": "030812001",
-    "ho_ten": "Đỗ Ngọc Linh",
-    "dia_chi": "175 Nguyễn Trãi",
-    "tinh_thanh": "Thái Nguyên",
-    "xa_phuong": "Xã Phú Lạc",
-    "gioi_tinh": "Nữ",
-    "ngay_sinh": "1973-10-29",
-    "sdt": "0965570775",
-    "lich_lam_viec": [
-      "T3_SANG",
-      "T3_CHIEU",
-      "T6_CHIEU"
+      "T7_SANG"
     ],
     "luong_cb": 19500000
+  },
+  {
+    "ma_dinh_danh": "020919001",
+    "ho_ten": "Nguyễn Đức Huy",
+    "dia_chi": "86 Lạch Tray",
+    "tinh_thanh": "Vĩnh Long",
+    "xa_phuong": "Xã Tân Long Hội",
+    "gioi_tinh": "Nam",
+    "ngay_sinh": "1988-09-06",
+    "sdt": "0359997200",
+    "lich_lam_viec": [
+      "T2_CHIEU",
+      "T6_SANG",
+      "T7_CHIEU"
+    ],
+    "luong_cb": 21250000
   },
   {
     "ma_dinh_danh": "010914001",
