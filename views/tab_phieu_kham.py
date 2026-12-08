@@ -25,10 +25,30 @@ def _tien(so):
     return helpers.dinh_dang_tien(int(so))
 
 
+def _nhan_dich_vu(dv):
+    """Định dạng chuỗi hiển thị dịch vụ cho Combobox."""
+    return f"{dv['ma_dich_vu']} - {dv['ten_dich_vu']} - {_tien(dv['don_gia'])}"
+
+
+def _chon_dich_vu_goi_y(ds_dich_vu, ma_chuyen_khoa=None):
+    """Gợi ý dịch vụ khám phù hợp theo mã chuyên khoa bác sĩ (mặc định dịch vụ đầu tiên)."""
+    hop_le = [d for d in ds_dich_vu if d.get("trang_thai", True)]
+    if not hop_le:
+        return None
+    if ma_chuyen_khoa:
+        for d in hop_le:
+            if d.get("ma_chuyen_khoa") == ma_chuyen_khoa:
+                return d
+    return hop_le[0]
+
+
+KHONG_CHON_DV = "(Không chọn - thêm sau)"
+
+
 class DialogTaoPhieu(tk.Toplevel):
     """Hộp thoại lập phiếu khám mới."""
 
-    def __init__(self, parent, ds_benh_nhan, ds_bac_si, khi_luu):
+    def __init__(self, parent, ds_benh_nhan, ds_bac_si, khi_luu, ds_dich_vu=None):
         super().__init__(parent)
         self.title("Tạo phiếu khám")
         self.resizable(False, False)
@@ -36,6 +56,9 @@ class DialogTaoPhieu(tk.Toplevel):
         self.khi_luu = khi_luu
         self.ds_bn = {f"{b.ma_dinh_danh} - {b.ho_ten}": b.ma_dinh_danh for b in ds_benh_nhan}
         self.ds_bs = {f"{b.ma_dinh_danh} - {b.hoc_vi}. {b.ho_ten}": b.ma_dinh_danh for b in ds_bac_si}
+        self._bs_theo_nhan = {f"{b.ma_dinh_danh} - {b.hoc_vi}. {b.ho_ten}": b for b in ds_bac_si}
+        self._ds_dich_vu = list(ds_dich_vu or [])
+        self.ds_dv = {_nhan_dich_vu(d): d["ma_dich_vu"] for d in self._ds_dich_vu}
 
         khung = ttk.Frame(self, padding=12)
         khung.pack(fill="both", expand=True)
@@ -49,17 +72,36 @@ class DialogTaoPhieu(tk.Toplevel):
         self.txt = tk.Text(khung, width=40, height=4)
         self.txt.grid(row=2, column=1, pady=4)
 
+        ttk.Label(khung, text="Dịch vụ ban đầu").grid(row=3, column=0, sticky="w", pady=4)
+        self.cb_dv = ttk.Combobox(
+            khung,
+            values=[KHONG_CHON_DV] + list(self.ds_dv),
+            state="readonly",
+            width=40,
+        )
+        self.cb_dv.set(KHONG_CHON_DV)
+        self.cb_dv.grid(row=3, column=1, pady=4)
+        self.cb_bs.bind("<<ComboboxSelected>>", self._goi_y_dv)
+
         nut = ttk.Frame(khung)
-        nut.grid(row=3, column=0, columnspan=2, pady=(8, 0))
+        nut.grid(row=4, column=0, columnspan=2, pady=(8, 0))
         ttk.Button(nut, text="Tạo phiếu", command=self._luu).pack(side="left", padx=4)
         ttk.Button(nut, text="Hủy", command=self.destroy).pack(side="left", padx=4)
         self.grab_set()
+
+    def _goi_y_dv(self, _e=None):
+        """Tự động gợi ý dịch vụ khám tương ứng chuyên khoa của bác sĩ được chọn."""
+        bs = self._bs_theo_nhan.get(self.cb_bs.get())
+        goi_y = _chon_dich_vu_goi_y(self._ds_dich_vu, bs.ma_chuyen_khoa if bs else None)
+        if goi_y:
+            self.cb_dv.set(_nhan_dich_vu(goi_y))
 
     def _luu(self):
         du_lieu = {
             "ma_benh_nhan": self.ds_bn.get(self.cb_bn.get()),
             "ma_bac_si": self.ds_bs.get(self.cb_bs.get()),
             "trieu_chung": self.txt.get("1.0", "end").strip(),
+            "ma_dich_vu": self.ds_dv.get(self.cb_dv.get()),
         }
         if self.khi_luu(du_lieu):
             self.destroy()
@@ -76,8 +118,8 @@ class TabPhieuKham(ttk.Frame):
         self.ql_bs = ql_bac_si or QuanLyBacSi()
         self.ma_dang_chon = None
         self.don_thuoc = []
-        self.dich_vu = {f"{d['ma_dich_vu']} - {d['ten_dich_vu']} - {_tien(d['don_gia'])}": d["ma_dich_vu"]
-                        for d in self.ql.lay_dich_vu()}
+        self._ds_dich_vu = self.ql.lay_dich_vu()
+        self.dich_vu = {_nhan_dich_vu(d): d["ma_dich_vu"] for d in self._ds_dich_vu}
 
         self._tao_loc()
         self._tao_bang()
@@ -273,6 +315,7 @@ class TabPhieuKham(ttk.Frame):
             for bien in (self.var_ma_bn, self.var_bs, self.var_ngay, self.var_trieu_chung):
                 bien.set("")
             self.var_tong.set("Tổng tiền: 0 đ")
+            self.cb_dv.set("")
             self._dat_trang_thai()
             return
         self.var_ten.set(f"{pk.ma_phieu_kham} - {self._ten_bn(pk.ma_benh_nhan)}")
@@ -290,6 +333,12 @@ class TabPhieuKham(ttk.Frame):
         self._ve_thuoc()
         if pk.ngay_tai_kham:
             self.dp_tai_kham.set_date(pk.ngay_tai_kham)
+        if pk.trang_thai_kham == "Dang_kham" and not pk.danh_sach_dich_vu:
+            bs = self.ql_bs.tim_theo_ma(pk.ma_bac_si)
+            goi_y = _chon_dich_vu_goi_y(self._ds_dich_vu, bs.ma_chuyen_khoa if bs else None)
+            self.cb_dv.set(_nhan_dich_vu(goi_y) if goi_y else "")
+        else:
+            self.cb_dv.set("")
         self._dat_trang_thai(pk)
 
     @staticmethod
@@ -332,12 +381,17 @@ class TabPhieuKham(ttk.Frame):
 
     def _mo_tao_phieu(self):
         ds_bn = self.ql_bn.lay_tat_ca() if self.ql_bn else []
-        DialogTaoPhieu(self, ds_bn, self.ql_bs.lay_tat_ca(), self._tao_phieu)
+        DialogTaoPhieu(self, ds_bn, self.ql_bs.lay_tat_ca(), self._tao_phieu, self._ds_dich_vu)
 
     def _tao_phieu(self, du_lieu):
+        ma_dv = du_lieu.pop("ma_dich_vu", None)
         ok, tb, pk = self.ql.tao_phieu_kham(du_lieu)
         if not self._bao(ok, tb):
             return False
+        if ma_dv:
+            ok_dv, tb_dv = self.ql.them_dich_vu(pk.ma_phieu_kham, ma_dv, 1)
+            if not ok_dv:
+                self._bao(False, tb_dv)
         self.ma_dang_chon = pk.ma_phieu_kham
         self.var_tim.set("")
         self.cb_loc.set(TAT_CA)

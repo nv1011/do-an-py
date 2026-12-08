@@ -49,6 +49,19 @@ def chay_kiem_thu():
         assert pk1.trang_thai_thanh_toan == "Chua_thanh_toan"
         print(f"   -> [OK] {msg} (Mã: {pk1.ma_phieu_kham})")
 
+        # 1b. Thử hoàn tất khám khi chưa có dịch vụ nào (Bắt buộc phải chặn)
+        print("\n1b. Kiểm tra ràng buộc: Không cho hoàn tất khám khi chưa có dịch vụ:")
+        ok_ht_empty, msg_ht_empty = ql.hoan_tat_kham(
+            ma_pk=pk1.ma_phieu_kham,
+            chan_doan="Rối loạn tiền đình",
+            loi_dan="",
+            don_thuoc=[],
+            nguoi_thuc_hien={"vai_tro": "bac_si", "ma_bac_si": "010120001"},
+        )
+        assert not ok_ht_empty
+        assert pk1.trang_thai_kham == "Dang_kham"
+        print(f"   -> [OK] Đã chặn đúng: {msg_ht_empty}")
+
         # 2. Thêm dịch vụ vào phiếu khám
         print("\n2. Thêm dịch vụ khám lâm sàng và cận lâm sàng:")
         ok_dv1, msg_dv1 = ql.them_dich_vu(pk1.ma_phieu_kham, "DV001", so_luong=1)

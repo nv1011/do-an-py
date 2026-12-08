@@ -218,6 +218,8 @@ class QuanLyPhieuKhamGia:
         pk, loi = self._phieu_dang_kham(ma_pk)
         if not pk:
             return False, loi
+        if not pk.danh_sach_dich_vu:
+            return False, "Phiếu khám chưa có dịch vụ nào! Vui lòng thêm ít nhất 1 dịch vụ trước khi hoàn tất khám."
         chan_doan = (chan_doan or "").strip()
         if not chan_doan:
             return False, "Chẩn đoán không được để trống khi hoàn tất khám!"
