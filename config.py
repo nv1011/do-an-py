@@ -91,7 +91,7 @@ CA_TRUC = {"SANG": ("07:30", "11:30"), "CHIEU": ("13:30", "17:30")}
 
 VAI_TRO_ADMIN = "admin"
 VAI_TRO_LE_TAN = "le_tan"
-DANH_SACH_VAI_TRO = [VAI_TRO_ADMIN, VAI_TRO_LE_TAN]
+DANH_SACH_VAI_TRO = [VAI_TRO_ADMIN, VAI_TRO_LE_TAN, VAI_TRO_BAC_SI]
 
 
 # ---------- Dữ liệu mẫu (dùng bởi services/tao_du_lieu_mau.py) ----------
