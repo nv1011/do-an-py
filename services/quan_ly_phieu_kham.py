@@ -209,6 +209,9 @@ class QuanLyPhieuKham:
             if vai_tro == "bac_si" and ma_bs and pk.ma_bac_si != ma_bs:
                 return False, "Quyền bị từ chối: Bác sĩ chỉ được hoàn tất phiếu khám do chính mình phụ trách!"
 
+        if not pk.danh_sach_dich_vu:
+            return False, "Phiếu khám chưa có dịch vụ nào! Vui lòng thêm ít nhất 1 dịch vụ trước khi hoàn tất khám."
+
         chan_doan_clean = str(chan_doan or "").strip()
         if not chan_doan_clean:
             return False, "Chẩn đoán bệnh không được để trống khi hoàn tất khám!"
