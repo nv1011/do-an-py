@@ -1,8 +1,8 @@
-"""Dịch vụ thống kê lượt khám và doanh thu (chỉ vai trò admin sử dụng, UI ẩn tab với vai trò khác).
+"""thong ke luot kham va doanh thu (admin-only, an tab thong ke voi cac role khac).
 
-Quy chuẩn tính toán (docs/hop_dong_ham.md, mục 2.6):
-- Lượt khám: số phiếu có trang_thai_kham == "Hoan_thanh", tính theo ngay_kham.
-- Doanh thu: tổng tiền các phiếu có trang_thai_thanh_toan == "Da_thanh_toan", tính theo ngay_kham.
+quy chuan tinh toan (docs/hop_dong_ham.md, mục 2.6):
+- luot kham: so phieu trang_thai_kham == "Hoan_thanh", tinh theo ngay_kham.
+- doanh thu: tong tien cac phieu trang_thai_thanh_toan == "Da_thanh_toan", tinh theo ngay_kham.
 """
 
 import calendar
@@ -26,16 +26,16 @@ NHAN_TRANG_THAI_THANH_TOAN = {
 }
 
 TEN_KHOA_KHAC = "Khác"
-# Giá trị BacSi.hoc_vi trả về khi mã học vị không có trong config.HOC_VI
+# BacSi.hoc_vi return "khac" khi ma hoc vi ko co trong config.HOC_VI
 HOC_VI_KHONG_RO = "Không rõ"
 
-# Excel ở máy dùng dấu ';' làm dấu phân cách (nhiều máy cài vùng Việt Nam) sẽ gộp mọi cột vào một ô
-# nếu file CSV dùng dấu ','. Dòng "sep=," ở đầu file buộc Excel dùng đúng dấu ','.
+# neu excel dung ';' lam seperator se gop moi column vao 1 o
+# neu file CSV dung ','. line "sep=," o dau file buoc excel dung ','.
 THEM_DONG_SEP_CHO_EXCEL = True
 
 
 class ThongKe:
-    """Thống kê lượt khám, doanh thu, cơ cấu chuyên khoa và xuất báo cáo CSV từ dữ liệu phiếu khám."""
+    """thong ke luot kham, doanh thu, co cau chuyen khoa và xuat CSV từ data phieu kham."""
 
     def __init__(
         self,
@@ -44,10 +44,10 @@ class ThongKe:
         json_store=None,
         ten_file_chuyen_khoa=FILE_CHUYEN_KHOA,
     ):
-        """Nhận các manager đã tạo sẵn để dùng chung dữ liệu với các tab khác.
+        """claim created managers de dung chung data voi cac other tabs.
 
-        Tham số bỏ trống sẽ được tạo mới từ json_store (hoặc JsonStore mặc định).
-        ten_file_chuyen_khoa là file danh mục chuyên khoa (mặc định lấy từ config).
+        none params se dc tao moi tu json_store (or default JsonStore).
+        ten_file_chuyen_khoa file category chuyen khoa (default lay tu config).
         """
         self.store = json_store or JsonStore()
         self.ten_file_chuyen_khoa = ten_file_chuyen_khoa
@@ -59,7 +59,7 @@ class ThongKe:
         self.nap_danh_muc_chuyen_khoa()
 
     def nap_danh_muc_chuyen_khoa(self):
-        """Đọc chuyen_khoa.json và lập bảng {mã chuyên khoa: tên chuyên khoa}; bản ghi thiếu khóa bị bỏ qua."""
+        """load chuyen_khoa.json va lap tablr {ma chuyen khoa: ten chuyen khoa}; ban ghi thieu key dc skip"""
         self._ten_khoa = {}
         for d in self.store.doc_file(self.ten_file_chuyen_khoa):
             ma = str(d.get("ma_chuyen_khoa") or "").strip()
@@ -67,10 +67,10 @@ class ThongKe:
             if ma and ten:
                 self._ten_khoa[ma] = ten
 
-    # ------------------------------------------------------------ nội bộ
+    # noi bo
     @staticmethod
     def _chuan_ngay(gia_tri, ten_tham_so):
-        """Đưa tham số về kiểu date; ném ValueError nếu không phải date/datetime."""
+        """dua param ve format date; throw ValueError if not date/datetime."""
         if isinstance(gia_tri, datetime):
             return gia_tri.date()
         if isinstance(gia_tri, date):
@@ -79,12 +79,12 @@ class ThongKe:
 
     @staticmethod
     def _kiem_tra_nam(nam):
-        """Ném ValueError nếu năm không phải số nguyên trong khoảng 1..9999."""
+        """throw ValueError if nam int not in [1, 9999]."""
         if isinstance(nam, bool) or not isinstance(nam, int) or not 1 <= nam <= 9999:
             raise ValueError("Năm không hợp lệ!")
 
     def _loc(self, tu_ngay, den_ngay, trang_thai_kham=None, trang_thai_thanh_toan=None):
-        """Lấy các phiếu có ngay_kham trong [tu_ngay, den_ngay], có thể lọc thêm theo hai trạng thái."""
+        """lay cac phieu o ngay_kham trong [tu_ngay, den_ngay], filter them 1 trong 2 status."""
         ket_qua = []
         for pk in self.ql_phieu_kham.lay_tat_ca():
             if not tu_ngay <= pk.ngay_kham <= den_ngay:
@@ -100,7 +100,7 @@ class ThongKe:
         return ket_qua
 
     def _bang_ten_bac_si(self):
-        """Lập bảng {mã bác sĩ: tên hiển thị}. Tên trùng nhau được gắn thêm mã để không bị gộp khi đếm."""
+        """lap bang {ma bac si: display name}. ten trung nhau se dc + ma de ko bi gop khi count."""
         bang, da_dung = {}, set()
         for bs in self.ql_bac_si.lay_tat_ca():
             ten = (
@@ -116,12 +116,12 @@ class ThongKe:
 
     @staticmethod
     def _sap_giam_dan(dem):
-        """Sắp xếp dict {tên: số lượng} giảm dần theo số lượng, bằng nhau thì theo tên."""
+        """sap xep dict {ten: so luong} descending theo quantity, if = thi sap xep theo name."""
         return dict(sorted(dem.items(), key=lambda kv: (-kv[1], kv[0])))
 
-    # --------------------------------------------------- thống kê theo thời gian
+    # thong ke theo thoi gian
     def thong_ke_theo_thang(self, nam):
-        """Trả về {tháng: {"luot_kham": n, "doanh_thu": x}} cho đủ 12 tháng của năm (tháng không có dữ liệu là 0)."""
+        """return {thang: {"luot_kham": n, "doanh_thu": x}} enough 12 m of y (m without data = 0)."""
         self._kiem_tra_nam(nam)
         ket_qua = {t: {"luot_kham": 0, "doanh_thu": 0.0} for t in range(1, 13)}
         for pk in self._loc(date(nam, 1, 1), date(nam, 12, 31)):
@@ -133,7 +133,7 @@ class ThongKe:
         return ket_qua
 
     def thong_ke_theo_ngay(self, nam, thang):
-        """Trả về {ngày: {"luot_kham": n, "doanh_thu": x}} cho mọi ngày của tháng (kể cả ngày không có dữ liệu)."""
+        """return {ngay: {"luot_kham": n, "doanh_thu": x}} cho moi d of m (even d without data)."""
         self._kiem_tra_nam(nam)
         if (
             isinstance(thang, bool)
@@ -142,6 +142,11 @@ class ThongKe:
         ):
             raise ValueError("Tháng phải là số nguyên từ 1 đến 12!")
         so_ngay = calendar.monthrange(nam, thang)[1]
+        """
+        calendar.monthrage(y, m) return tuple 2 int (firstweekday, num_days)
+        firstweekday = thu trong tuan cua day = 1
+        num_days = tong so ngay trong thang do
+        """
         ket_qua = {n: {"luot_kham": 0, "doanh_thu": 0.0} for n in range(1, so_ngay + 1)}
         for pk in self._loc(date(nam, thang, 1), date(nam, thang, so_ngay)):
             ngay = pk.ngay_kham.day
@@ -152,28 +157,28 @@ class ThongKe:
         return ket_qua
 
     def thong_ke_doanh_thu_theo_thang(self, nam):
-        """Trả về {tháng: tổng tiền} của các phiếu đã thanh toán trong năm (đủ 12 tháng)."""
+        """return {thang: tong tien} cua cac phieu da thanh toan trong nam (du 12 m)."""
         return {t: v["doanh_thu"] for t, v in self.thong_ke_theo_thang(nam).items()}
 
-    # ------------------------------------------------ thống kê theo khoảng ngày
+    # thong ke theo khoang ngay
     def thong_ke_luot_kham_theo_bac_si(self, tu_ngay, den_ngay):
-        """Trả về {tên bác sĩ: số ca khám} trong khoảng ngày, sắp giảm dần; bác sĩ không có ca nào vẫn có mặt (0).
+        """return {ten bac si: so ca kham} trong khoang ngay, descending; bs ko co ca van co mat (0).
 
-        tu_ngay > den_ngay không phải lỗi: mọi bác sĩ cùng có 0 ca.
+        tu_ngay > den_ngay not error: moi bs cung co 0 ca.
         """
         tu_ngay = self._chuan_ngay(tu_ngay, "Từ ngày")
         den_ngay = self._chuan_ngay(den_ngay, "Đến ngày")
         bang_ten = self._bang_ten_bac_si()
         dem = {ten: 0 for ten in bang_ten.values()}
         for pk in self._loc(tu_ngay, den_ngay, trang_thai_kham=HOAN_THANH):
-            ten = bang_ten.get(pk.ma_bac_si, pk.ma_bac_si)  # bác sĩ đã bị xóa: hiện mã
+            ten = bang_ten.get(pk.ma_bac_si, pk.ma_bac_si)  # del bs: display ma
             dem[ten] = dem.get(ten, 0) + 1
         return self._sap_giam_dan(dem)
 
     def thong_ke_co_cau_chuyen_khoa(self, tu_ngay, den_ngay):
-        """Trả về {tên chuyên khoa: số lượt khám} trong khoảng ngày, sắp giảm dần.
+        """return {ten chuyen khoa: so luot kham} trong khoang ngay, descending.
 
-        Chuyên khoa lấy từ BacSi.ma_chuyen_khoa; mã không có trong chuyen_khoa.json được gộp vào "Khác".
+        chuyen khoa lay tu BacSi.ma_chuyen_khoa; ma ko co trong chuyen_khoa.json dc gop vao "khac".
         """
         tu_ngay = self._chuan_ngay(tu_ngay, "Từ ngày")
         den_ngay = self._chuan_ngay(den_ngay, "Đến ngày")
@@ -187,11 +192,11 @@ class ThongKe:
             dem[ten] = dem.get(ten, 0) + 1
         return self._sap_giam_dan(dem)
 
-    # ------------------------------------------------------------ xuất báo cáo
+    # xuat bao cao
     def xuat_bao_cao_csv(self, duong_dan, tu_ngay, den_ngay):
-        """Xuất mọi phiếu khám trong khoảng ngày ra file CSV (UTF-8 có BOM, mở được bằng Excel).
+        """xuat moi phieu kham trong khoang ngay ra file CSV (UTF-8, can open with Excel).
 
-        Trả về (True, thông báo) khi thành công, (False, lý do) khi tham số sai hoặc không ghi được file.
+        return (True, thong bao) if success, (False, reason) khi param false or couldnt read file.
         """
         try:
             tu_ngay = self._chuan_ngay(tu_ngay, "Từ ngày")
@@ -223,6 +228,7 @@ class ThongKe:
                 if THEM_DONG_SEP_CHO_EXCEL:
                     f.write("sep=,\n")
                 w = csv.writer(f)
+                # writer() return obj writer to convert python data to csv lines and write into csvfile
                 w.writerow(
                     [
                         "Mã phiếu",
@@ -234,6 +240,7 @@ class ThongKe:
                         "Thanh toán",
                         "Tổng tiền",
                     ]
+                    # ghi 1 row duy nhat tu iterable
                 )
                 for pk in ds:
                     ma_khoa = bang_khoa.get(pk.ma_bac_si, pk.ma_bac_si[2:4])

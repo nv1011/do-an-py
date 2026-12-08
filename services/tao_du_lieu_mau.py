@@ -44,6 +44,7 @@ from config import (
 
 
 def bo_dau(chuoi):  # bo dau tieng viet de xu li o cac buoc sau
+    """bo dau tieng viet"""
     chuoi = chuoi.replace("đ", "d").replace("Đ", "D")
     phan_tach = unicodedata.normalize("NFD", chuoi)
     # unicodedata.normalize(form, unistr) chuan hoa cac unistr (unicode string) ve 1 dang chuan duy nhat theo form (NFC, NFD, NFKC, NFKD)
@@ -52,7 +53,7 @@ def bo_dau(chuoi):  # bo dau tieng viet de xu li o cac buoc sau
 
 
 def doc_dia_chi_tu_file(duong_dan=FILE_TINH_THANH):
-    # Lay tinh va phuong/xa tu tinh_thanh.json; loi file thi dung du lieu du phong
+    """lay tinh va phuong/xa tu tinh_thanh.json; loi file thi dung du lieu du phong"""
     try:
         with open(duong_dan, "r", encoding="utf-8") as f:
             du_lieu = json.load(f)
@@ -71,6 +72,7 @@ def doc_dia_chi_tu_file(duong_dan=FILE_TINH_THANH):
 
 
 def chon_dia_chi(dia_chi_goc):
+    """random lay so dg + ten dg + tinh + xa/phuong"""
     tinh = random.choice(list(dia_chi_goc))
     return {
         "dia_chi": f"{random.randint(1, 200)} {random.choice(DUONG)}",
@@ -80,6 +82,7 @@ def chon_dia_chi(dia_chi_goc):
 
 
 def sinh_ho_ten(gioi_tinh):
+    """random lay ho + ten dem + ten"""
     ho = random.choices(HO, weights=TRONG_SO_HO)[0]
     # rand chon 1 phan tu ho tu list HO
     # voi trong so tuong ung trong list TRONG_SO_HO (cung do dai voi HO) de dieu chinh xac suat xuat hien cua tung ho
@@ -91,6 +94,7 @@ def sinh_ho_ten(gioi_tinh):
 
 
 def sinh_sdt(da_dung):
+    """random lay sdt"""
     # 10 so, dau so thuoc nha mang that; khong trung trong toan bo du lieu mau
     while True:
         sdt = random.choice(DAU_SO) + "".join(random.choices("0123456789", k=7))
@@ -100,6 +104,7 @@ def sinh_sdt(da_dung):
 
 
 def sinh_so_bhyt(da_dung):
+    """random lay ma bhyt"""
     # Theo mau nhom da nhap: 13 chu so, bat dau bang 401
     while True:
         so_bhyt = "401" + "".join(random.choices("0123456789", k=10))
@@ -109,8 +114,10 @@ def sinh_so_bhyt(da_dung):
 
 
 def sinh_email(ho_ten, nam_sinh, da_dung):
+    """random lay ho + ten + dem + mien de tao ra 1 new random email"""
     cac_phan = bo_dau(ho_ten).lower().split()
     ho, ten, dem = cac_phan[0], cac_phan[-1], cac_phan[1:-1]
+    # seq[start:stop]: nhu vd tren la bo pt dau (1) & cuoi (-1) va lay tat ca pt
     kieu = [
         "".join(cac_phan),
         f"{ten}.{ho}",
@@ -129,6 +136,7 @@ def sinh_email(ho_ten, nam_sinh, da_dung):
 
 
 def sinh_tien_su(tuoi):
+    """random ti le co tien su benh va tiep do random benh"""
     if random.random() < 0.4:
         return "Không có"
     hop_le = [ten for ten, tuoi_toi_thieu in TIEN_SU if tuoi >= tuoi_toi_thieu]
@@ -136,10 +144,12 @@ def sinh_tien_su(tuoi):
 
 
 def sinh_ds_benh_nhan(so_luong, dia_chi_goc, da_dung_sdt):
+    """"""
     hom_nay = date.today()
-    # Sap xep ngay dang ky tang dan de so thu tu trong ngay cap phat tu 000001
+    # Sap xep ngay dang ky ascending de so thu tu trong ngay cap phat tu 000001
     ds_ngay = sorted(
         hom_nay - timedelta(days=random.randint(0, SO_NGAY_DANG_KY))
+        # timedelta dung de bieu dien 1 khoang thoi gian
         for _ in range(so_luong)
     )
     dem_theo_ngay = {}

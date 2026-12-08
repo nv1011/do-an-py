@@ -2,7 +2,7 @@
 from datetime import date
 from models.tai_khoan import TaiKhoan
 from services.json_store import JsonStore
-from config import DANH_SACH_VAI_TRO, VAI_TRO_ADMIN, VAI_TRO_LE_TAN, FILE_TAI_KHOAN
+from config import DANH_SACH_VAI_TRO, VAI_TRO_ADMIN, VAI_TRO_LE_TAN, FILE_TAI_KHOAN, VAI_TRO_BAC_SI
 
 
 class QuanLyTaiKhoan:

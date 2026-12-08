@@ -12,8 +12,10 @@ for pk in ds_phieu:
     ngay_str = str(pk["ngay_kham"])
     ngay = (
         datetime.strptime(ngay_str, "%d/%m/%Y").date()
+        # strptime(date_string, format) phan tich date_string (dd/mm) dua theo format va return obj datetime.datetime
         if "/" in ngay_str
         else datetime.fromisoformat(ngay_str).date()
+        # fromisoformat(date_string) convert iso 8601 str (vd: 2026-12-08 or 2026-12-08T21:59:00+07:00) to obj datetime without callout fromat like strptime()
     )
     if ngay.year == nam:
         if pk.get("trang_thai_kham") == "Hoan_thanh":

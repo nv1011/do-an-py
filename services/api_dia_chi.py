@@ -12,7 +12,7 @@ class goi_api:
         self.timeout = timeout
 
     def goi_api_lay_json(self, duong_dan, tham_so=None):
-        # duong dan la phan url noi ngay sau base url. vd: /new-provinces
+        # duong_dan la phan url noi ngay sau base url. vd: /new-provinces
         response = requests.get(
             f"{self.base_url}{duong_dan}",
             params=tham_so,
@@ -22,7 +22,9 @@ class goi_api:
             # moi request di qua self.session deu tu mang header nay
             timeout=self.timeout,
         )
+        # get() send GET request to URL and return obj response gom co params, headers, timeout
         response.raise_for_status()
+        # raise_for_status() check ma status HTTP cua repsonse va throw exception requests.HTTPError (return none if success)
         # neu sv return error code: 429 = goi qua nhieu, 500 = loi sv thi throw requests.exceptions.HTTPError
         return response.json()
 
